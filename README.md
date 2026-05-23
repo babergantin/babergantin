@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Bonifer 👋
 
-<!--
-**babergantin/babergantin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Science & Analytics Student** @ University of Texas at Austin
 
-Here are some ideas to get you started:
+I'm passionate about turning data into actionable insights. Currently working on machine learning projects focused on user engagement prediction, mental health analytics, and computer vision.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 **Studying:** BS in Informatics (Human-Centered Data Science) | May 2026  
+💼 **Experience:** Data-Driven Cybersecurity Consultant @ Spoke  
+🔧 **Tech Stack:** Python, SQL, Scikit-learn, Pandas, TensorFlow  
+📊 **Interests:** Predictive modeling, feature engineering, data visualization
+
+📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/boniferbergantin) | babergantinjr@gmail.com
+
+---
+
+### Featured Projects
+- 🎯 **User Engagement Prediction** - ML model improving recall 10x using SMOTE
+- 🎵 **Music & Mental Health Analysis** - Exploring correlations between listening habits and wellbeing
